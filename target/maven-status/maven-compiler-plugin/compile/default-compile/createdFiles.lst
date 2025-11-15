@@ -1,0 +1,10 @@
+com\chat\config\CustomAuthenticationProvider.class
+com\chat\controller\ChatController.class
+com\chat\model\ChatMessage.class
+com\chat\config\WebSocketEventListener.class
+com\chat\model\User.class
+com\chat\config\WebSocketConfig.class
+com\chat\service\MessageService.class
+com\chat\ChatApplication.class
+com\chat\service\UserService.class
+com\chat\config\SecurityConfig.class

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Application</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sockjs-client@1.6.1/dist/sockjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/stompjs@2.3.3/lib/stomp.min.js"></script>
+</head>
+<body class="chat-body">
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>Chat Application</h2>
+            <div class="header-actions">
+                <span id="current-user" class="current-user"></span>
+                <button id="logout-btn" class="btn btn-secondary">Logout</button>
+            </div>
+        </div>
+
+        <div class="chat-main">
+            <div class="users-sidebar">
+                <h3>Online Users</h3>
+                <div id="users-list" class="users-list">
+                    <div class="loading">Loading users...</div>
+                </div>
+            </div>
+
+            <div class="chat-area">
+                <div id="messages-container" class="messages-container">
+                    <div class="loading">Loading messages...</div>
+                </div>
+
+                <div class="message-input-area">
+                    <div class="input-actions">
+                        <label for="image-input" class="image-upload-btn">
+                            <span>📷</span>
+                            <input type="file" id="image-input" accept="image/*" style="display: none;">
+                        </label>
+                    </div>
+                    <input type="text" id="message-input" placeholder="Type your message..." autocomplete="off">
+                    <button id="send-btn" class="btn btn-primary">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/chat.js"></script>
+</body>
+</html>
+
+
